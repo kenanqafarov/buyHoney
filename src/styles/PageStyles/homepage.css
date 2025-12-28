@@ -1,0 +1,150 @@
+/* HomePage.css */
+:root {
+  --primary-gold: #d4a017;
+  --accent-gold: #f0c14a;
+  --dark-text: #333;
+  --light-bg: #fffdf5;
+  --card-bg: #ffffff;
+  --shadow: 0 4px 20px rgba(0,0,0,0.08);
+  --border-radius: 12px;
+  --transition: all 0.3s ease;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: var(--light-bg);
+  color: var(--dark-text);
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(rgba(212,160,23,0.75), rgba(212,160,23,0.55)), url('https://www.garnierusa.com/-/media/project/loreal/brand-sites/garnier/usa/us/ingredients/2023/sub-pages/new-hero-banner-honey_1116x460.jpg?rev=378004c561b943f1a475b950add07e10&cx=0&cy=0&cw=900&ch=460&hash=D19A547E80C647D4BCD9A0D2E55449EE');
+  background-size: cover;
+  background-position: center;
+  padding: 90px 10%;
+  text-align: center;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 46px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 19px;
+  max-width: 800px;
+  margin: 0 auto 40px;
+}
+
+.hero-btn {
+  background-color: white;
+  color: var(--primary-gold);
+  padding: 14px 38px;
+  border: none;
+  border-radius: 30px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Filter Section */
+.filter-section {
+  padding: 40px 10%;
+  background-color: white;
+}
+
+.filter-box {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  align-items: end;
+}
+
+.filter-box select, .filter-box input {
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.show-ads-btn {
+  background-color: var(--primary-gold);
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  grid-column: 1 / -1; /* Tam eni tutur */
+  justify-self: center; /* Tam ortada */
+  width: fit-content;
+}
+
+/* Products Grid */
+.content {
+  padding: 40px 10%;
+}
+
+.content h2 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 50px;
+  color: var(--dark-text);
+}
+
+.ads-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.ad-card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+
+.ad-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.ad-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.ad-info {
+  padding: 20px;
+}
+
+.price {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--primary-gold);
+  margin-bottom: 8px;
+}
+
+.type {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.details {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.city-date {
+  font-size: 13px;
+  color: #999;
+}
